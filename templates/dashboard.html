@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — WhatsApp Automation{% endblock %}
+{% block content %}
+<section class="page-header">
+  <h1>Dashboard</h1>
+  <p class="subtitle">Monitor conversations and test the chatbot in real time.</p>
+</section>
+<section class="stats-grid" id="statsGrid">
+  <div class="stat-card"><span class="stat-label">Total Messages</span><span class="stat-value" id="statTotal">—</span></div>
+  <div class="stat-card"><span class="stat-label">Unique Senders</span><span class="stat-value" id="statSenders">—</span></div>
+  <div class="stat-card"><span class="stat-label">Top Intent</span><span class="stat-value" id="statIntent">—</span></div>
+</section>
+<section class="panel-grid">
+  <div class="panel">
+    <h2>Live Simulator</h2>
+    <p class="hint">Test bot logic without Twilio credentials.</p>
+    <form id="simulateForm" class="form">
+      <label>Sender (WhatsApp ID)</label>
+      <input type="text" id="simSender" value="whatsapp:+10000000000" />
+      <label>Message</label>
+      <textarea id="simMessage" rows="3" placeholder="Try: hello, pricing, services..."></textarea>
+      <button type="submit" class="btn btn-primary">Send Test</button>
+    </form>
+    <pre id="simResult" class="code-block">Response will appear here...</pre>
+  </div>
+  <div class="panel">
+    <h2>Recent Conversations</h2>
+    <div id="recentLogs" class="log-list">Loading...</div>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>document.body.dataset.page = "dashboard";</script>
+{% endblock %}

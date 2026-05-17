@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Logs — WhatsApp Automation{% endblock %}
+{% block content %}
+<section class="page-header">
+  <h1>Conversation Logs</h1>
+  <p class="subtitle">Search and browse stored message history.</p>
+</section>
+<section class="toolbar">
+  <input type="search" id="logSearch" placeholder="Search messages, replies, senders..." />
+  <button class="btn btn-primary" id="logSearchBtn">Search</button>
+  <button class="btn btn-ghost" id="logRefreshBtn">Refresh</button>
+</section>
+<section class="panel">
+  <div id="fullLogs" class="log-table-wrap">Loading...</div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>document.body.dataset.page = "logs";</script>
+{% endblock %}

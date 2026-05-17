@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Home — WhatsApp Automation{% endblock %}
+{% block content %}
+<section class="page-header">
+  <h1>WhatsApp Automation System</h1>
+  <p class="subtitle">AI-powered messaging automation with FAQ chatbot, webhooks, and real-time logging.</p>
+</section>
+<section class="hero-grid">
+  <div class="card highlight">
+    <h2>Auto Reply</h2>
+    <p>Instant automated responses with customizable templates and keyword triggers.</p>
+  </div>
+  <div class="card">
+    <h2>FAQ Chatbot</h2>
+    <p>Intent detection and keyword matching for services, pricing, contact, and more.</p>
+  </div>
+  <div class="card">
+    <h2>Conversation Logs</h2>
+    <p>SQLite + JSON storage for full message history and analytics.</p>
+  </div>
+  <div class="card">
+    <h2>Twilio Webhook</h2>
+    <p>Secure inbound message handling via Twilio WhatsApp Sandbox API.</p>
+  </div>
+</section>
+<section class="cta-row">
+  <a href="/dashboard" class="btn btn-primary">Open Dashboard</a>
+  <a href="/api/health" class="btn btn-ghost" target="_blank">API Health</a>
+</section>
+{% endblock %}

@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Settings — WhatsApp Automation{% endblock %}
+{% block content %}
+<section class="page-header">
+  <h1>Settings</h1>
+  <p class="subtitle">Manage FAQ entries and auto-reply templates.</p>
+</section>
+<section class="panel-grid">
+  <div class="panel">
+    <h2>FAQ Entries</h2>
+    <p class="hint">Edit JSON-backed FAQ data. Save to apply changes instantly.</p>
+    <textarea id="faqEditor" class="json-editor" rows="16"></textarea>
+    <button class="btn btn-primary" id="saveFaqBtn">Save FAQ</button>
+    <span id="faqStatus" class="status-msg"></span>
+  </div>
+  <div class="panel">
+    <h2>Auto Replies</h2>
+    <textarea id="autoEditor" class="json-editor" rows="16"></textarea>
+    <button class="btn btn-primary" id="saveAutoBtn">Save Auto Replies</button>
+    <span id="autoStatus" class="status-msg"></span>
+  </div>
+</section>
+<section class="panel">
+  <h2>Webhook URLs</h2>
+  <ul class="webhook-list">
+    <li><strong>Inbound:</strong> <code>/webhook/whatsapp</code></li>
+    <li><strong>Status:</strong> <code>/webhook/status</code></li>
+  </ul>
+  <p class="hint">Set <code>PUBLIC_BASE_URL</code> in .env and point Twilio sandbox to your public URL.</p>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>document.body.dataset.page = "settings";</script>
+{% endblock %}

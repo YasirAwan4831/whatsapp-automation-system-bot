@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}WhatsApp Automation{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}" />
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-icon">◈</span>
+        <span class="brand-text">WA Bot</span>
+      </div>
+      <nav class="nav">
+        <a href="/" class="nav-link {% if request.path == '/' %}active{% endif %}">Home</a>
+        <a href="/dashboard" class="nav-link {% if request.path == '/dashboard' %}active{% endif %}">Dashboard</a>
+        <a href="/logs" class="nav-link {% if request.path == '/logs' %}active{% endif %}">Logs</a>
+        <a href="/analytics" class="nav-link {% if request.path == '/analytics' %}active{% endif %}">Analytics</a>
+        <a href="/settings" class="nav-link {% if request.path == '/settings' %}active{% endif %}">Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <span class="status-dot online"></span> System Online
+      </div>
+    </aside>
+    <main class="main-content">
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='js/dashboard.js') }}" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>
