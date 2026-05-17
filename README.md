@@ -1,146 +1,75 @@
+# WhatsApp Automation System
 
-# 🤖 WhatsApp Automation System
+A Python-based WhatsApp automation project designed to automate customer interactions using smart auto-replies and FAQ-based chatbot logic.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Automation-blue?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/Flask-Backend-black?style=for-the-badge&logo=flask" />
-  <img src="https://img.shields.io/badge/Twilio-WhatsApp-red?style=for-the-badge&logo=twilio" />
-  <img src="https://img.shields.io/badge/Status-Development-success?style=for-the-badge" />
-</p>
+This system can receive messages, process user queries, generate automatic responses, and store conversation logs for monitoring and analytics.
 
----
+The project is built using **Flask**, **Twilio WhatsApp API**, and Python automation workflows with a modular backend architecture.
 
-## 📌 Overview
+## Features
 
-A Python-based WhatsApp automation system designed to automate customer interactions through smart auto-replies and FAQ-driven chatbot workflows.
+- Auto Reply System with customizable templates
+- FAQ Chatbot (services, pricing, contact, hours, portfolio, internship)
+- Conversation Logging (SQLite + JSON)
+- Webhook Integration with Twilio signature validation
+- Admin Dashboard (dark theme, simulator, analytics)
 
-The application can receive incoming WhatsApp messages, process user queries, generate automated responses, and maintain conversation logs for monitoring and analytics purposes.
-
-Built with a modular backend architecture using Flask, Twilio WhatsApp API, and Python automation workflows.
-
----
-
-## ✨ Features
-
-- ⚡ Auto Reply System  
-- 💬 FAQ Chatbot Logic  
-- 📁 Conversation Logging  
-- 🔗 Webhook Integration  
-- 🧠 Smart Response Handling  
-
----
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |------------|---------|
-| Python | Core Backend Logic |
-| Flask | API & Webhook Server |
-| Twilio API | WhatsApp Integration |
-| JSON / Logs | Conversation Storage |
+| Python | Core backend |
+| Flask | API & webhook server |
+| Twilio | WhatsApp messaging |
+| SQLite / JSON | Persistence |
+
+## Quick Start
+
+```bash
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+copy .env.example .env
+python run.py
+```
+
+Open **http://localhost:5000/dashboard** to test the bot without Twilio.
+
+## Twilio Setup
+
+1. Copy `.env.example` to `.env` and add Twilio credentials.
+2. Expose your server with ngrok: `ngrok http 5000`
+3. Set `PUBLIC_BASE_URL` to your ngrok URL.
+4. Configure Twilio Sandbox webhook: `POST {PUBLIC_BASE_URL}/webhook/whatsapp`
+
+See [docs/setup_guide.md](docs/setup_guide.md) for full instructions.
+
+## Project Structure
+
+```
+app/          Flask app, webhook, bot engine
+core/         Intent detection, keyword matching
+api/          Twilio integration
+database/     SQLite, FAQ JSON, conversation logs
+templates/    Dashboard pages
+static/       CSS & JavaScript
+tests/        pytest suite
+docs/         Architecture & API docs
+```
+
+## Testing
+
+```bash
+pytest tests/ -v
+python tests/verify_system.py
+```
+
+## Documentation
+
+- [Setup Guide](docs/setup_guide.md)
+- [Architecture](docs/architecture.md)
+- [API Docs](docs/api_docs.md)
 
 ---
 
-## 🚀 Project Status
-
-> This project is currently under development as part of an AI & Automation Internship Program.
-
----
-
-## Professional Folder Structure
-
-```
-whatsapp-automation-bot/
-│
-├── app/
-│   ├── __init__.py
-│   ├── routes.py
-│   ├── webhook.py
-│   ├── handlers.py
-│   ├── bot_engine.py
-│   ├── faq_manager.py
-│   ├── auto_reply.py
-│   └── logger_system.py
-│
-├── core/
-│   ├── __init__.py
-│   ├── message_processor.py
-│   ├── response_generator.py
-│   ├── keyword_matcher.py
-│   ├── intent_detector.py
-│   └── automation_engine.py
-│
-├── database/
-│   ├── chats.db
-│   ├── faq_data.json
-│   ├── auto_replies.json
-│   └── conversation_logs/
-│
-├── static/
-│   ├── css/
-│   │   └── main.css
-│   │
-│   ├── js/
-│   │   └── dashboard.js
-│   │
-│   ├── images/
-│   └── icons/
-│
-├── templates/
-│   ├── index.html
-│   ├── dashboard.html
-│   ├── logs.html
-│   ├── analytics.html
-│   └── settings.html
-│
-├── tests/
-│   ├── test_bot.py
-│   ├── test_webhook.py
-│   ├── test_replies.py
-│   └── verify_system.py
-│
-├── utils/
-│   ├── config.py
-│   ├── validators.py
-│   ├── helpers.py
-│   ├── file_manager.py
-│   └── security.py
-│
-├── api/
-│   ├── twilio_api.py
-│   ├── whatsapp_cloud.py
-│   └── webhook_manager.py
-│
-├── logs/
-│   ├── app.log
-│   ├── errors.log
-│   └── conversations.log
-│
-├── storage/
-│   ├── backups/
-│   ├── exports/
-│   └── user_sessions/
-│
-├── docs/
-│   ├── api_docs.md
-│   ├── setup_guide.md
-│   └── architecture.md
-│
-├── .env
-├── .gitignore
-├── app.py
-├── requirements.txt
-├── README.md
-└── run.py
-
-```
------
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:25D366,100:128C7E&height=120&section=footer"/>
-</p>
-
-
-
-
-
+Developed as part of an **AI & Automation Internship** program.

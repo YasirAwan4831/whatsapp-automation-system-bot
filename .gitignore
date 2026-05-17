@@ -1,0 +1,64 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database & runtime
+database/chats.db
+database/conversation_logs/*.json
+logs/*.log
+storage/backups/*
+storage/exports/*
+storage/user_sessions/*
+!storage/**/.gitkeep
+!logs/.gitkeep
+!database/conversation_logs/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Secrets
+*.pem
+credentials.json
+
+#  ------------------
+
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+database/chats.db
+
+# Logs
+logs/
+database/conversation_logs/
+
+# Testing cache
+.pytest_cache/
+
+# Storage runtime files
+storage/backups/
+storage/exports/
+storage/user_sessions/
+
+README.md

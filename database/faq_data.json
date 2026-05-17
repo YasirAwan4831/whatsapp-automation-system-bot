@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "answer": "Hello! 👋 Welcome to our AI & Automation assistant. How can I help you today? Type *help* for menu options.",
+      "category": "General",
+      "id": "faq_greeting",
+      "intent": "greeting",
+      "keywords": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "salam"
+      ],
+      "question": "Greeting"
+    },
+    {
+      "answer": "We offer:\n• WhatsApp automation & chatbots\n• AI workflow integration\n• Custom Flask/Python backends\n• FAQ & customer support bots\n\nReply *pricing* for plans or *contact* to reach our team.",
+      "category": "Services",
+      "id": "faq_services",
+      "intent": "services",
+      "keywords": [
+        "service",
+        "services",
+        "what do you offer",
+        "solutions"
+      ],
+      "question": "What services do you offer?"
+    },
+    {
+      "answer": "💰 *Pricing Overview*\n\n• Starter — automation setup from $199/mo\n• Business — FAQ + logging + dashboard from $249/mo\n• Enterprise — custom integrations (contact us)\n\nExact quotes depend on message volume and features.",
+      "category": "Pricing",
+      "id": "faq_pricing",
+      "intent": "pricing",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "fee",
+        "how much"
+      ],
+      "question": "What are your prices?"
+    },
+    {
+      "answer": "📞 *Contact Us*\n\n• Email: myasirtech4831@gmail.com\n• Phone: +92 (336) 557-6803\n• Web: https://yasirawaninfo.vercel.app/\n\nOffice visits by appointment only.",
+      "category": "Contact",
+      "id": "faq_contact",
+      "intent": "contact",
+      "keywords": [
+        "contact",
+        "email",
+        "phone",
+        "reach",
+        "address"
+      ],
+      "question": "How can I contact you?"
+    },
+    {
+      "answer": "🕐 *Office Hours*\n\nMon–Fri: 9:00 AM – 5:00 PM (UK Standard time)\nSat: 10:00 AM – 2:00 PM\nSun: Closed\n\nThis bot is available 24/7 for instant replies.",
+      "category": "Office",
+      "id": "faq_timing",
+      "intent": "timing",
+      "keywords": [
+        "timing",
+        "hours",
+        "office hours",
+        "open",
+        "schedule"
+      ],
+      "question": "What are your office hours?"
+    },
+    {
+      "answer": "📁 *Portfolio*\n\nView our projects at https://yasirawaninfo.vercel.app/\n\nIncludes WhatsApp bots, Flask APIs and automation dashboards built for internship & client demos.",
+      "category": "Portfolio",
+      "id": "faq_portfolio",
+      "intent": "portfolio",
+      "keywords": [
+        "portfolio",
+        "projects",
+        "work",
+        "samples"
+      ],
+      "question": "Can I see your portfolio?"
+    },
+    {
+      "answer": "🎓 *AI & Automation Internship*\n\n• Duration: 8–12 weeks\n• Stack: Python, Flask, Twilio, SQLite\n• Focus: real-world bots & dashboards\n\nApply: https://github.com/YasirAwan4831 with your GitHub link.",
+      "category": "Internship",
+      "id": "faq_internship",
+      "intent": "internship",
+      "keywords": [
+        "internship",
+        "intern",
+        "apply",
+        "program"
+      ],
+      "question": "Tell me about the internship"
+    },
+    {
+      "answer": "Type any of: services, pricing, contact, hours, portfolio, internship",
+      "category": "General",
+      "id": "faq_help",
+      "intent": "help",
+      "keywords": [
+        "help",
+        "menu",
+        "options",
+        "support"
+      ],
+      "question": "Help menu"
+    }
+  ]
+}
